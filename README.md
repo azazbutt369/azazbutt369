@@ -14,6 +14,22 @@
 
 ---
 
+## Client Decision Matrix
+
+Browse all showcases interactively by buyer segment in the [Client Demo Catalog](https://azazbutt369.github.io/client-demo-catalog/) ([source](https://github.com/azazbutt369/client-demo-catalog)), or jump directly to the verified proof repository for your engineering goal:
+
+| Client Need | Flagship Showcase | Verified Technical Proof | Target Audience |
+| :--- | :--- | :--- | :--- |
+| **Reliable RAG & Retrieval Benchmarks** | [azaz-rag-evaluation-workbench](https://github.com/azazbutt369/azaz-rag-evaluation-workbench) | BM25 vs Sparse Hybrid RRF (`0.903` MRR@5) vs Feature Reranker, 95% cluster bootstrap CIs, dev-only abstention calibration, `CLIENT_BRIEF.pdf`, green CI | AI Startups & Technical Founders |
+| **ML Leakage & Production Readiness Audits** | [ml-leakage-audit-workbench](https://github.com/azazbutt369/ml-leakage-audit-workbench) | 11-rule temporal/entity/preprocessing leakage audit, 90-day outcome-window purging, SHA-256 fit provenance, calibrated baselines, FastAPI + Streamlit | Businesses & ML Engineering Teams |
+| **Scalable LLM Evaluation Infrastructure** | [open_bench_ml](https://github.com/azazbutt369/open_bench_ml) | Asynchronous multi-provider LLM eval harness (OpenAI, Gemini, Anthropic, Ollama), Redis/ARQ workers, PostgreSQL/SQLModel, Docker Compose | AI Infra & LLM Evaluation Teams |
+| **Local & Private Agentic AI Systems** | [ml-paper-tutor-agent](https://github.com/azazbutt369/ml-paper-tutor-agent) | 100% local privacy-first PDF RAG tutor (Ollama Qwen2.5, FAISS 384-dim, LangChain, Streamlit, 139 unit tests, Release `v1.0.0`); extracted from the 56-notebook [agentic_ai](https://github.com/azazbutt369/agentic_ai) ecosystem | Agentic AI & Local LLM Buyers |
+| **Reproducible Deep Learning & XAI Research** | [deep_learning_projects](https://github.com/azazbutt369/deep_learning_projects) (`brain_tumour_classification/`) | Multi-backbone TensorFlow/Keras MRI brain tumor ensemble (DenseNet121, EfficientNetB4, EfficientNetV2B3, Xception) + Grad-CAM saliency maps | Research Labs & PhD/MPhil Scholars |
+
+*Reference & curriculum repositories: [agentic_ai](https://github.com/azazbutt369/agentic_ai) (56 AI Engineer roadmap notebooks across PyTorch & TensorFlow) and [car_price_prediction](https://github.com/azazbutt369/car_price_prediction) (tabular regression workflow).*
+
+---
+
 ### 👨‍💻 About Me
 
 - 🔬 **Research & Scientific Writing**: Specialized in technical research manuscript formulation, empirical methodology design, and reproducible deep learning experiments. Extensive research experience in medical imaging and neuroimaging (multi-architecture transfer learning and ensemble models for MRI brain tumor classification).
@@ -46,26 +62,6 @@
 - 🧠 **Medical Computer Vision & Neuroimaging**: Designing deep convolutional networks and transfer learning pipelines on clinical MRI datasets ($T_1, T_2$, FLAIR), implementing preprocessing (skull stripping, CLAHE contrast enhancement), and multi-class brain tumor classification (Glioma, Meningioma, Pituitary).
 - 📊 **Empirical Methodology & Ablation**: Conducting rigorous hypothesis-driven experiments, isolated component ablation studies, statistical significance testing (p-values, confidence intervals), and multi-backbone benchmarking (DenseNet-121, EfficientNet-B4/V2-B3, Xception).
 - 🔍 **Clinical Explainability**: Validating model decision boundaries with **Grad-CAM**, Score-CAM, and saliency heatmaps to ensure predictions correlate with true neuroanatomical lesion pathology rather than spurious artifacts.
-
----
-
-### 🌟 Featured Projects
-
-#### 1. [Agentic AI & AI Engineer Roadmap 2026](https://github.com/azazbutt369/agentic_ai)
-> Complete production curriculum covering 40 executable Jupyter notebooks across PyTorch and TensorFlow tracks (Foundations, ML, Deep Learning, Generative AI, MLOps, Edge INT8) with strict guarantees (10-section format, zero placeholders, reproducibility). Includes the flagship **ML Paper Tutor Agent** — a 100% free local RAG system powered by Qwen2.5, FAISS, and Streamlit.
-- **Tech Stack:** `Python` · `PyTorch` · `TensorFlow` · `LangChain` · `FAISS` · `Ollama` · `Streamlit`
-
-#### 2. [Deep Learning Applications: Brain Tumor Classification & Research](https://github.com/azazbutt369/deep_learning_projects)
-> End-to-end medical neuroimaging study and benchmark. Evaluates multiple deep backbones (DenseNet-121, EfficientNet-B4, EfficientNetV2-B3, Xception) with custom ensemble strategies for multi-class MRI brain tumor detection. Engineered with publication-ready evaluation pipelines: ROC-AUC curves, sensitivity/specificity diagnostics, Grad-CAM visual interpretability, and reproducible experiment configs.
-- **Tech Stack:** `PyTorch` · `Computer Vision` · `DenseNet` · `EfficientNet` · `Grad-CAM` · `Medical AI` · `LaTeX`
-
-#### 3. [OpenBench ML](https://github.com/azazbutt369/open_bench_ml)
-> A modular benchmarking, testing, and evaluation framework for classical and deep learning models. Standardizes performance comparisons across regression, classification, and computer vision pipelines with automated logging and Dockerized testing environments.
-- **Tech Stack:** `Python` · `scikit-learn` · `Docker` · `PyTest` · `Pipelines`
-
-#### 4. [Car Price Prediction & Tabular ML Workflow](https://github.com/azazbutt369/car_price_prediction)
-> Production tabular regression pipeline featuring robust automated feature engineering (power transforms, target encoding, outlier clipping) and tree-ensemble models with cross-validation.
-- **Tech Stack:** `scikit-learn` · `XGBoost` · `Seaborn` · `Streamlit`
 
 ---
 
