@@ -1,15 +1,14 @@
 <div align="center">
 
-# Hi, I'm Azaz Butt 👋
-### **AI Engineer · Deep Learning Researcher · LLM Systems Architect**
+# Azaz Butt
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Azaz_Butt-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/)
+### **AI/ML Engineer, Researcher & Software Engineer**
+**Where AI Research Meets Real-World Engineering**
+
+[![Client Demo Catalog](https://img.shields.io/badge/Client_Demo_Catalog-Live_Hub-00F0FF?style=for-the-badge&logo=githubpages&logoColor=black)](https://azazbutt369.github.io/client-demo-catalog/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Azaz_Butt-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/azaz-ur-rehman-butt)
+[![Email](https://img.shields.io/badge/Email-azazbutt369%40gmail.com-10B981?style=for-the-badge&logo=gmail&logoColor=white)](mailto:azazbutt369@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-azazbutt369-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/azazbutt369)
-[![Email](https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:azazbutt369@gmail.com)
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Deep+Learning+Research+%26+Scientific+Writing;Medical+AI+%26+MRI+Brain+Tumor+Classification;Autonomous+Agentic+AI+Pipelines+%26+Workflows;Production+RAG+%26+Local+LLM+Inference;High-Throughput+MLOps+%26+Edge+Deployment" alt="Typing SVG" />
-</p>
 
 </div>
 
@@ -70,20 +69,6 @@
 
 ---
 
-### 📈 GitHub Statistics
-
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=azazbutt369&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Azaz's GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=azazbutt369&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" width="48%" />
-</div>
-
-<div align="center">
-  <br>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=azazbutt369&theme=tokyonight&hide_border=true" alt="GitHub Streak" width="97%" />
-</div>
-
----
-
-<div align="center">
-  <sub>Designed & engineered with precision by <a href="https://github.com/azazbutt369">Azaz Butt</a>. Open to collaborate on cutting-edge Agentic AI and ML systems.</sub>
+  <sub>Azaz Butt (@azazbutt369) · Gujranwala, Pakistan · Open to Global Remote AI/ML Engineering &amp; Research Engagements · <a href="mailto:azazbutt369@gmail.com">azazbutt369@gmail.com</a></sub>
 </div>
