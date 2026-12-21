@@ -22,18 +22,19 @@ Browse all showcases interactively by buyer segment in the [Client Demo Catalog]
 | :--- | :--- | :--- | :--- |
 | **Reliable RAG & Retrieval Benchmarks** | [azaz-rag-evaluation-workbench](https://github.com/azazbutt369/azaz-rag-evaluation-workbench) | BM25 vs Sparse Hybrid RRF (`0.903` MRR@5) vs Feature Reranker, 95% cluster bootstrap CIs, dev-only abstention calibration, `CLIENT_BRIEF.pdf`, green CI | AI Startups & Technical Founders |
 | **ML Leakage & Production Readiness Audits** | [ml-leakage-audit-workbench](https://github.com/azazbutt369/ml-leakage-audit-workbench) | 11-rule temporal/entity/preprocessing leakage audit, 90-day outcome-window purging, SHA-256 fit provenance, calibrated baselines, FastAPI + Streamlit | Businesses & ML Engineering Teams |
+| **Tabular Dataset and Model Audits** | [ml-audit-studio](https://github.com/azazbutt369/ml-audit-studio) | Quality, leakage, evaluation, drift, fairness, explainability, and robustness checks on tabular data, with a FastAPI service, React UI, and MCP widget | Businesses & ML Engineering Teams |
 | **Scalable LLM Evaluation Infrastructure** | [open_bench_ml](https://github.com/azazbutt369/open_bench_ml) | Asynchronous multi-provider LLM eval harness (OpenAI, Gemini, Anthropic, Ollama), Redis/ARQ workers, PostgreSQL/SQLModel, Docker Compose | AI Infra & LLM Evaluation Teams |
 | **Local & Private Agentic AI Systems** | [ml-paper-tutor-agent](https://github.com/azazbutt369/ml-paper-tutor-agent) | 100% local privacy-first PDF RAG tutor (Ollama Qwen2.5, FAISS 384-dim, LangChain, Streamlit, 139 unit tests, Release `v1.0.0`); extracted from the 56-notebook [agentic_ai](https://github.com/azazbutt369/agentic_ai) ecosystem | Agentic AI & Local LLM Buyers |
 | **Reproducible Deep Learning & XAI Research** | [deep_learning_projects](https://github.com/azazbutt369/deep_learning_projects) (`brain_tumour_classification/`) | Multi-backbone TensorFlow/Keras MRI brain tumor ensemble (DenseNet121, EfficientNetB4, EfficientNetV2B3, Xception) + Grad-CAM saliency maps | Research Labs & PhD/MPhil Scholars |
 
-*Reference & curriculum repositories: [agentic_ai](https://github.com/azazbutt369/agentic_ai) (56 AI Engineer roadmap notebooks across PyTorch & TensorFlow) and [car_price_prediction](https://github.com/azazbutt369/car_price_prediction) (tabular regression workflow).*
+*Reference & curriculum repository: [agentic_ai](https://github.com/azazbutt369/agentic_ai) (56 AI Engineer roadmap notebooks across PyTorch & TensorFlow).*
 
 ---
 
 ## Who I Work With
 
 - **AI Startups & Technical Founders**: Production RAG evaluation harnesses (BM25, hybrid RRF, abstention calibration), scalable multi-provider LLM benchmarking, and privacy-first local agentic workflows (Ollama, FAISS, LangChain).
-- **Businesses & ML Engineering Teams**: Tabular ML governance, automated temporal and entity leakage auditing, SHA-256 fit provenance, FastAPI serving, and interactive Streamlit diagnostics.
+- **Businesses & ML Engineering Teams**: Tabular ML governance, dataset and model audits, automated temporal and entity leakage auditing, SHA-256 fit provenance, FastAPI serving, and interactive diagnostics.
 - **Research Labs & PhD/MPhil Scholars**: Reproducible deep learning pipelines (TensorFlow/Keras, PyTorch), medical neuroimaging ensembles, Grad-CAM explainability, statistical validation (bootstrap CIs, ablation studies), and IMRAD scientific manuscript authoring (LaTeX, Overleaf).
 
 ---
